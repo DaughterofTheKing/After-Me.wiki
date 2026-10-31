@@ -1,0 +1,78 @@
+# After Me: Android Application Project Outline
+
+**Developer:** Houda Bazzi  
+**Course:** COM437 Mobile Application Development  
+**Platform:** Android  
+**Development Environment:** Android Studio (Java and XML)
+
+## 1. Project Purpose
+
+After Me is a task-centered digital legacy and emergency guidance application. Its purpose is to help individuals organize essential information and provide clear instructions to trusted people when assistance is needed.
+
+Rather than simply storing documents, the application is designed to help users understand what needs to be done, where to find relevant information, and which steps to take next.
+
+## 2. Business Problem
+
+During emergencies, serious illness, or other unexpected circumstances, families and trusted individuals may struggle to locate important information and understand their responsibilities. Details may be scattered across different accounts, documents, and devices.
+
+After Me aims to reduce confusion by bringing essential guidance together in one organized application.
+
+## 3. Target Users
+
+- Individuals who want to prepare instructions for emergencies or unexpected circumstances.
+- Family members and trusted contacts who may need guidance.
+- People responsible for helping manage another person's essential affairs.
+
+## 4. Planned Application Features
+
+### My Information
+A section for organizing important personal details and references to essential records.
+
+### Trusted Contacts
+A section for identifying people who may need to be contacted or authorized to assist.
+
+### Emergency Instructions
+A section for organizing practical, task-based guidance so trusted individuals can understand what actions to take.
+
+### Security and Access
+Future development will explore appropriate authentication, secure data storage, and controlled access to sensitive information.
+
+## 5. Application Structure
+
+The current prototype includes:
+
+1. **Welcome Screen:** Introduces the application and provides a Get Started button.
+2. **Dashboard:** Displays My Information, Trusted Contacts, and Emergency Instructions.
+3. **Future Screens:** Will support navigation, information entry, and task-based guidance.
+
+The dashboard buttons currently serve as interface placeholders.
+
+## 6. Development Tools
+
+- Android Studio for application development.
+- Java for application logic.
+- XML for screen layouts.
+- Android Emulator for testing.
+- GitHub for version control and project documentation.
+
+## 7. Development Plan
+
+**Weeks 1–2:** Define the business problem, outline the application, create the Android project, and build the initial interface.
+
+**Weeks 3–4:** Develop navigation and begin implementing the application's main sections.
+
+**Weeks 5–6:** Expand functionality, evaluate secure storage options, and test application behavior.
+
+**Weeks 7–8:** Refine the interface, address identified issues, complete testing, and prepare the final project submission.
+
+This schedule is a proposed development plan and may change as the project progresses.
+
+## 8. Current Progress
+
+The Android Studio project has been created and successfully tested in an emulator. The welcome screen, Get Started navigation, and dashboard are functioning. The three dashboard sections are displayed but do not yet have individual functionality.
+
+## 9. Expected Outcome
+
+The intended outcome is an Android application that offers organized, understandable guidance for trusted individuals during difficult or unexpected situations. The final project will demonstrate the functionality completed during the COM437 course.
+
+**Current status:** Early-stage educational prototype. Not intended for storing real sensitive information at this stage.
