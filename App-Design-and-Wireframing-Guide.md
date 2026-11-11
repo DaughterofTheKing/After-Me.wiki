@@ -32,7 +32,17 @@ To create one:
 
 **After Me example:** The dashboard includes My Information, Trusted Contacts, and Emergency Instructions. Comparing a hand-drawn sketch with a Justinmind wireframe helped evaluate whether simplifying the navigation would make these sections easier to locate.
 
+**Figure 1. Initial hand-drawn wireframe:** Shows the original dashboard with three main sections, navigation icons, and a menu.
+
+<img width="350" alt="AfterMe_sketch" src="https://github.com/user-attachments/assets/eb3fc094-230a-4973-9263-819dc9becb97" />
+
+**Figure 2. Revised Justinmind wireframe:** Simplifies the dashboard by emphasizing three main buttons and reducing unnecessary navigation options, making important information easier to locate.
+
+<img width="500" alt="AfterMe_Dashboard_Wireframe_D3" src="https://github.com/user-attachments/assets/a17611e9-a00f-484e-8954-1566ac8e8ec8" />
+
 ## 4. Plan Navigation and User Feedback
+
+
 
 A user flow describes the steps someone follows to complete a task. For example:
 
