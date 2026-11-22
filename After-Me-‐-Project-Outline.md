@@ -45,7 +45,7 @@ The current prototype includes:
 2. **Dashboard:** Displays My Information, Trusted Contacts, and Emergency Instructions.
 3. **Future Screens:** Will support navigation, information entry, and task-based guidance.
 
-The dashboard buttons currently serve as interface placeholders.
+The dashboard was initially developed with placeholder sections. The Trusted Contacts section now includes initial functionality supported by a Room database for local storage. My Information and Emergency Instructions remain under development.
 
 ## 6. Development Tools
 
@@ -54,6 +54,7 @@ The dashboard buttons currently serve as interface placeholders.
 - XML for screen layouts.
 - Android Emulator for testing.
 - GitHub for version control and project documentation.
+- Room database for local data storage and management of trusted contacts.
 
 ## 7. Development Plan
 
@@ -69,10 +70,36 @@ This schedule is a proposed development plan and may change as the project progr
 
 ## 8. Current Progress
 
-The Android Studio project has been created and successfully tested in an emulator. The welcome screen, Get Started navigation, and dashboard are functioning. The three dashboard sections are displayed but do not yet have individual functionality.
+The Android Studio project has been created and successfully tested in an emulator. The welcome screen, Get Started navigation, and dashboard are functioning.
+
+As of Week 5, development has expanded to include initial Trusted Contacts functionality and Room database integration for local data storage. The Android project has also been committed and pushed to GitHub.
+
+My Information and Emergency Instructions remain under development. Additional testing, interface improvements, and security considerations are planned.
 
 ## 9. Expected Outcome
 
 The intended outcome is an Android application that offers organized, understandable guidance for trusted individuals during difficult or unexpected situations. The final project will demonstrate the functionality completed during the COM437 course.
 
 **Current status:** Early-stage educational prototype. Not intended for storing real sensitive information at this stage.
+
+## 10. Development Changelog
+
+### Previous Development (Weeks 1–2)
+- Defined the business problem, project purpose, and target users.
+- Created the Android Studio project using Java and XML.
+- Developed the welcome screen, dashboard, and initial navigation.
+- Established the GitHub repository, README, and project Wiki.
+
+### Current Development (Weeks 3–5)
+- Expanded the application beyond its initial interface.
+- Added initial Trusted Contacts functionality.
+- Integrated Room for local database storage.
+- Committed and pushed the Android project to GitHub.
+- Updated project documentation to reflect development progress.
+
+### Future Development (Weeks 6–8)
+- Continue developing My Information and Emergency Instructions.
+- Refine navigation, forms, and user experience.
+- Test database operations and application functionality.
+- Evaluate security and access controls for sensitive information.
+- Address identified issues and prepare the final project submission.
