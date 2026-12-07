@@ -5,6 +5,20 @@
 **Platform:** Android  
 **Development Environment:** Android Studio (Java and XML)
 
+## Final Project Update | Version 1.1
+
+After Me 1.1 is the final COM437 Android prototype. The dashboard opens three working screens:
+
+- **My Information** saves a note about essential details or where to find important records.
+- **Trusted Contacts** saves names, relationships, and phone numbers in a local Room database. The form rejects missing fields and repeated submissions of the same contact.
+- **Emergency Instructions** saves what to do first, who to contact, and where to go. Users can mark a meeting point on the Canvas sketch, optionally capture coordinates, and enable a confirmation chime.
+
+On the Android emulator, the three emergency fields, coordinates, sketch marker, and sound setting were still present after reopening the screen. The chime played after saving when enabled. Users can enter a meeting place manually if location is unavailable.
+
+[Download the Android APK or source ZIP](https://github.com/DaughterofTheKing/After-Me/releases/tag/v1.1)
+
+The numbered sections below document the original project plan and development milestones.
+
 ## 1. Project Purpose
 
 After Me is a task-centered digital legacy and emergency guidance application. Its purpose is to help individuals organize essential information and provide clear instructions to trusted people when assistance is needed.
